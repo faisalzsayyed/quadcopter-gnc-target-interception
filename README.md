@@ -1,7 +1,7 @@
 # Quadcopter Guidance, Navigation & Control
 ### Four-Target Interception with GPS/IMU Sensor Fusion
 
-**Colorado State University — M.Eng Aerospace Engineering — MECH 580B6 Final Project — 2026**
+**Colorado State University — M.Eng Aerospace Engineering — MECH 580B6 Final Project — May 2026**
 
 ## Project Overview
 
